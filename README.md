@@ -9,4 +9,3 @@ gcc main.c -o minesweeper -lraylib -lGL -lm -lpthread -ldl -lrt -lX11
 ./minesweeper
 ```
 
-For a no-compile download (if you uploaded one), see **Releases**.
